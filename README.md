@@ -53,6 +53,8 @@ docs/           Architecture diagram and other figures
 |---|---|---|---|---|---|---|
 | run0 | Urgent-first | Scripted | none (before release-alignment fix) | ~6.9 s | – | `logs/run0-before-fix.txt` |
 | run1 | Urgent-first | Scripted | none (normal test) | ~7.2 s | `tests/run1-normal-urgentfirst.md` | `logs/run1-normal-urgentfirst.txt` |
+| run2 | Urgent-first | Scripted | none (normal test) | 20 s | `tests/run2-normal-urgentfirst-20s.md` | `logs/run2-normal-urgentfirst-20s.txt` |
+| run3 | Urgent-first | Scripted | TREND_EXEC_US 40000 → 150000 (stress test) | 20 s | `tests/run3-stress-urgentfirst-20s.md` | `logs/run3-stress-urgentfirst-20s.txt` |
 
 Each settings file lists every switch and parameter used, so a run can be repeated exactly.
 
